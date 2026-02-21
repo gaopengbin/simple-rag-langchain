@@ -1,0 +1,26 @@
+# Web 框架
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-dotenv>=1.0.0
+
+# 异步任务队列
+celery==5.3.6
+redis==5.0.1
+
+# ===== LangChain 核心 =====
+langchain>=0.3.19
+langchain-community>=0.3.18
+langchain-chroma>=0.2.2
+langchain-ollama>=0.3.2
+
+# 向量数据库（langchain-chroma 底层依赖）
+chromadb==0.4.22
+
+# 数值计算（chromadb 依赖，需固定版本）
+numpy<2
+
+# 请求库
+requests==2.31.0
+
+# 文件上传
+python-multipart==0.0.7

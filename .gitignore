@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# 环境变量（含 LangSmith API Key，绝对不能上传）
+.env
+
+# Chroma 向量数据（本地数据，体积大）
+chroma_data_lc/
+
+# 测试文档
+*.txt
+*.md
+!README.md
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+chroma_data_lc/
+*.bat
+README.md
+frontend-*.example
+.dockerignore
